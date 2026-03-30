@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Pigguuss😚💗</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1a0a12, #3b0f23, #12040d);
+      color: white;
+      overflow-x: hidden;
+      overflow-y: auto;
+      position: relative;
+    }
+
+    .screen {
+      position: absolute;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .screen.active {
+      display: flex;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 700px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 24px;
+      padding: 28px 20px;
+      text-align: center;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.4);
+      z-index: 2;
+      position: relative;
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: #ffd6e8;
+      margin-bottom: 12px;
+    }
+
+    p {
+      line-height: 1.7;
+      color: #ffeaf4;
+    }
+
+    .gift {
+      font-size: 4rem;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      margin-top: 18px;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: bold;
+      color: #5a0c2d;
+      background: linear-gradient(135deg, #ffd2e5, #ff9ec4);
+      box-shadow: 0 8px 20px rgba(255, 158, 196, 0.25);
+      margin-left: 6px;
+      margin-right: 6px;
+    }
+
+    input {
+      margin-top: 15px;
+      width: 100%;
+      max-width: 280px;
+      padding: 12px;
+      border-radius: 12px;
+      border: none;
+      outline: none;
+      text-align: center;
+      font-size: 1rem;
+    }
+
+    .message-box {
+      margin-top: 18px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 18px;
+      padding: 16px;
+      max-height: 52vh;
+      overflow-y: auto;
+      text-align: left;
+      white-space: pre-wrap;
+      color: #fff0f7;
+      line-height: 1.9;
+      font-size: 0.95rem;
+    }
+
+    .heart {
+      position: fixed;
+      bottom: -20px;
+      font-size: 18px;
+      animation: floatUp linear forwards;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    @keyframes floatUp {
+      from {
+        transform: translateY(0) scale(1);
+        opacity: 0.95;
+      }
+      to {
+        transform: translateY(-110vh) scale(1.5);
+        opacity: 0;
+      }
+    }
+
+    .music-note {
+      margin-top: 14px;
+      color: #ffd6e8;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- AUDIO -->
+  <audio id="bgMusic" loop>
+    <source src="song.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="screen active" id="screen1">
+    <div class="card">
+      <div class="gift">🎁💖</div>
+      <h1>Ith play chey nnit baki nokk 😚💗</h1>
+      <button class="btn" onclick="playSong()">Play Song 🎵</button>
+      <button class="btn" onclick="showScreen('screen2')">Open Surprise 🎁💝</button>
+      <p class="music-note" id="musicStatus"></p>
+    </div>
+  </div>
+
+  <div class="screen" id="screen2">
+    <div class="card">
+      <h1>Only the birthday boy can enter 😚🔒</h1>
+      <p>Enter the secret password ✨🌝</p>
+      <input type="password" id="pass" placeholder="Enter password 💗">
+      <br>
+      <button class="btn" onclick="checkPassword()">Unlock Gift 💗</button>
+      <p id="error" style="margin-top:10px;color:#ffb3d1;"></p>
+    </div>
+  </div>
+
+  <div class="screen" id="screen3">
+    <div class="card">
+      <div class="gift">🍰💗</div>
+      <h1>Happy Birthday, Pigguusse🥹💗</h1>
+      <p>You are the most precious gift I ever got 😚🫶🏻</p>
+
+      <div class="message-box">
+Ente life il currently poi kond irikna most beautiful moments ellm ninte koodaya...I don't knw how to explain but ente ettum veliya comfort zone aa neey...enk vendi inne vare aarum for real athmarthamayt karayna njn kanditla but youhhh😭💗
+
+Njn karanja ninte kann neraynathu ente sangadam nee ninte sangadm pole edkanathu elm njn notice cheythtind ..and ente kooda aaru ithpole inne vare ninntla piggu🥺😭💗
+
+You're the most precious gift I ever got🥹💗
+
+Njn sathyaytu aarem ithra adhikam snehichtla...I'm totally addicted to you 😭💗.. you're so so sooo special for me 🥹💗
+
+Ente past nokna aanel aarum ente kooda ninntla ...enne support cheyyum kooda indavum nn vishwasicha palaru enne ittit poite ullu enne hurt aakite ullu ..they don't even care about me ...but now athinu elm pakarm ayit ..njn life il ithrem sahicheni pakarm ayit I got youhhh🥺💗....
+
+Ente kooda njn snehicha avar okke nikn vendi njn kore effort ittit ind ..but arku enna benda ...hitler enne online ayit thanna use cheythit poi ...ethra okke use cheyn pattuo athrem use cheyth ...akif offline ayit enne use cheyth ...athum kore kollam ...aar illelu aish kooda indavum nn paranjt hitler nte per paranj ol poi ...at last nee mathra ente kooda indaye...only you 🥺💗....ente past il njn elladem thottitte ullu 😭.... friendship il aanelu relationship il aanelu brother sister Ithil aanelu...elladem njn thottitte ullu ....Ellaru enne use cheytht ittit poite ullu .....but nee kooda ninnu ..you stayed..enne ok aaki edth ...😭💗..enne happy aaki ..njn life il ettum koodthal happy ayath ninte kooda indavumbozha 🥹💗
+
+Enk ithrem past indaytu ..ithrem karyangal okke ente life il indaytu nee ente kooda ninnenu tanku so much 🥺💗...
+
+I knw past il ente oru mistake um lla ....but snehikna oru penninu vere aal mosham reethil thottinu..oral body mothm kandinu..ithokke ariyumbo vere arelu aanel ittit povuenu 🥺
+
+Enne oral online vazhi full use cheyth...enne kond palathum cheypich...offline il enne oral kore kollayt pala reethil bad touch cheyth...nnitu nee ente oprm niknile 🥺..enne ithuvare ente past vech enne onnum parayuo dheshyapeduo onnu cheythitla 🥺🫠💗
+
+Ente vittil aanel ente bagathn cheriya mistake indya vere enne kalambum dheshyapedum ...but nee njn nth cheythalu enne manasilakite ullu .. elm samadhanathode handle cheythte ullu 🥹🫶🏻ninte mummy kk aanu oru gift kodkande...bcz she raised a green forest 🥹🫠💗...
+
+Enk ninte bday kk nee agrahiknath elm vangich thernm nnu elm agrhm ind...but agrahikna elm vangich thern enk ippo avathenu I'm sorry ..but nee agrahiknelu appuram snehm thernu care thernu kooda nikaanu njn eplum indavum 🥺😚💗
+
+Nth sambhavichalu ink aar illelu njn indavum piggu ..I promise 🥹🫂😚
+
+Nee vicharikn indavum njn ippo full happy aa enk oru kozhpu lla still njn nthina past aloikne nthina sangada pedne karyne nn ...but idk ...enk orumathiri trauma ayi ..pedi ayi ...ella type of relation il um illa trust poi ...nee vannond mthra ippo enk "Love" nn paranja saadhanathil vishwasm vanne 🥹💗
+
+But still enk pediya elm ...enk arila engana ath maatti edkua nn .. I'm soooo sorry pigguse 🥺
+
+Enk ariya ente ee oru ith karnm nee kore karayanda vannitind ..ninna kore njn sangadapedthitind...but sherikum enk arila nthina enk ingana ellathinu pettn pedi vern nn🥺
+
+Enk pediya ente past il ulla pole eniyu avuo nn...njn ara vishwasicha Ellaru enna hurt akn🥺..enk pediya nink ennod ulla ishtm koryo nn ...enk ariya piggu nee orikalu enne ittittu povula ente kooda indavum nn ..but idk...nth cheriya situation vannalu ente past le karym mind il full 2x il itta pole repeat aavu 🥺😭
+
+Njn intentionally cheyna alla amma sathyaytu..trust me 🥺
+
+I love you so muchhh mwthe🥹😚💗
+
+Enne orikkalum ittit povarthe ..athrku snehichu poi ninna🥺😚...
+
+Aar nth paranjalu nee ente mathra always 🫂💗
+
+nee illengi njanu lla ...ente mwthaa neey 😚..inna njn arjun kodkula ..ponn pole nokku njn inna🥹😚💗
+
+njn ethratholam happy aano..athinde ore oru reason nee mathra💗
+
+I'm the happiest person just because of you pigguu🥹💗
+
+you're the only reason I'm here 🥹🫶🏻
+
+Happy birthday Mr hubby ji 🥹😚💗
+
+kettuo enne thanne?🌝😂😚
+illengil kollum njn ...mmmmm🔪
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const correctPassword = "18092023";
+    let heartsStarted = false;
+
+    function showScreen(id) {
+      document.querySelectorAll(".screen").forEach(screen => {
+        screen.classList.remove("active");
+      });
+      document.getElementById(id).classList.add("active");
+    }
+
+    function playSong() {
+      const music = document.getElementById("bgMusic");
+      const status = document.getElementById("musicStatus");
+
+      music.play()
+        .then(() => {
+          status.textContent = "Playingggg 😚🎵💗";
+        })
+        .catch(() => {
+          status.textContent = "Tap again pigguu 😭🎵";
+        });
+    }
+
+    function checkPassword() {
+      const input = document.getElementById("pass").value.trim();
+      const error = document.getElementById("error");
+
+      if (input === correctPassword) {
+        error.textContent = "";
+        showScreen("screen3");
+        if (!heartsStarted) {
+          startHearts();
+          heartsStarted = true;
+        }
+      } else {
+        error.textContent = "Wrong password pigguu 🥺💔";
+      }
+    }
+
+    function startHearts() {
+      setInterval(() => {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        const items = ["💖", "💗", "💕", "💞", "✨", "💘", "🩷"];
+        heart.textContent = items[Math.floor(Math.random() * items.length)];
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = (Math.random() * 16 + 18) + "px";
+        heart.style.animationDuration = (Math.random() * 3 + 4) + "s";
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 7000);
+      }, 300);
+    }
+  </script>
+
+</body>
+</html>
