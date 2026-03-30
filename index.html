@@ -131,11 +131,69 @@
       color: #ffd6e8;
       font-size: 0.95rem;
     }
+
+    .slider-wrap {
+      margin-top: 18px;
+      margin-bottom: 18px;
+    }
+
+    .slider {
+      position: relative;
+      width: 100%;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+
+    .slide {
+      width: 100%;
+      display: none;
+      object-fit: cover;
+      max-height: 420px;
+    }
+
+    .slide.active {
+      display: block;
+    }
+
+    .dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.35);
+    }
+
+    .dot.active {
+      background: #ffb7d5;
+    }
+
+    .selfie-box {
+      margin-top: 18px;
+    }
+
+    .selfie-box img {
+      width: 100%;
+      border-radius: 18px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+      object-fit: cover;
+    }
+
+    .selfie-caption {
+      margin-top: 10px;
+      color: #ffd6e8;
+      font-size: 0.95rem;
+    }
   </style>
 </head>
 <body>
 
-  <!-- AUDIO -->
   <audio id="bgMusic" loop>
     <source src="song.mp3" type="audio/mpeg">
   </audio>
@@ -166,6 +224,19 @@
       <div class="gift">🍰💗</div>
       <h1>Happy Birthday, Pigguusse🥹💗</h1>
       <p>You are the most precious gift I ever got 😚🫶🏻</p>
+
+      <div class="slider-wrap">
+        <div class="slider">
+          <img src="IMG_7671.JPG" class="slide active" alt="Memory 1">
+          <img src="2.jpg" class="slide" alt="Memory 2">
+          <img src="3.jpg" class="slide" alt="Memory 3">
+        </div>
+        <div class="dots">
+          <div class="dot active"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+        </div>
+      </div>
 
       <div class="message-box">
 Ente life il currently poi kond irikna most beautiful moments ellm ninte koodaya...I don't knw how to explain but ente ettum veliya comfort zone aa neey...enk vendi inne vare aarum for real athmarthamayt karayna njn kanditla but youhhh😭💗
@@ -221,18 +292,28 @@ Happy birthday Mr hubby ji 🥹😚💗
 kettuo enne thanne?🌝😂😚
 illengil kollum njn ...mmmmm🔪
       </div>
+
+      <div class="selfie-box">
+        <img src="IMG-20260314-WA0195.jpg" alt="Our Selfie">
+        <p class="selfie-caption">My happiest place is you 🥹💗</p>
+      </div>
     </div>
   </div>
 
   <script>
     const correctPassword = "18092023";
     let heartsStarted = false;
+    let slideInterval;
 
     function showScreen(id) {
       document.querySelectorAll(".screen").forEach(screen => {
         screen.classList.remove("active");
       });
       document.getElementById(id).classList.add("active");
+
+      if (id === "screen3") {
+        startSlider();
+      }
     }
 
     function playSong() {
@@ -277,6 +358,24 @@ illengil kollum njn ...mmmmm🔪
 
         setTimeout(() => heart.remove(), 7000);
       }, 300);
+    }
+
+    function startSlider() {
+      if (slideInterval) return;
+
+      const slides = document.querySelectorAll(".slide");
+      const dots = document.querySelectorAll(".dot");
+      let index = 0;
+
+      slideInterval = setInterval(() => {
+        slides[index].classList.remove("active");
+        dots[index].classList.remove("active");
+
+        index = (index + 1) % slides.length;
+
+        slides[index].classList.add("active");
+        dots[index].classList.add("active");
+      }, 2200);
     }
   </script>
 
